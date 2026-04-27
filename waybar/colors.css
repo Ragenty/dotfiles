@@ -1,0 +1,33 @@
+@define-color bg0 #1d2021;
+@define-color bg1 #282829;
+@define-color bg2 #3c3836;
+@define-color bg3 #504945;
+@define-color bg4 #665c54;
+
+@define-color fg #ebdbb2;
+
+@define-color red #cc241d;
+@define-color orange #d65d0e;
+@define-color yellow #d79921;
+@define-color green #98971a;
+@define-color aqua #689d6a;
+@define-color blue #458588;
+@define-color purple #b16286;
+
+@define-color grey0 #a89984;
+@define-color grey1 #928374;
+@define-color grey2 #7c6f64;
+
+@define-color base #0e0c12;
+@define-color surface #1b1722;
+@define-color overlay_lt #4e4868;
+@define-color overlay #2c2840;
+@define-color overlay_dk #161422;
+
+@define-color lavender #c9b8e8;
+@define-color lilac #d4aadd;
+@define-color rose #e8aac8;
+@define-color blush #f0b8cc;
+@define-color grey #a0a0b8;
+
+@define-color text #ede8f5;
